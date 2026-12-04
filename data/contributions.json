@@ -1,8 +1,8 @@
 {
   "username": "Pedrssa",
-  "generated_at": "2026-12-03T07:42:06Z",
-  "total": 2381,
-  "current_streak": 3,
+  "generated_at": "2026-12-04T14:58:55Z",
+  "total": 2458,
+  "current_streak": 5,
   "longest_streak": 13,
   "best_day": {
     "date": "2026-07-23",
@@ -532,7 +532,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 5,
+      "count": 8,
       "level": 1
     },
     {
@@ -797,8 +797,8 @@
     },
     {
       "date": "2026-11-24",
-      "count": 47,
-      "level": 2
+      "count": 58,
+      "level": 3
     },
     {
       "date": "2026-12-01",
@@ -1062,7 +1062,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 9,
+      "count": 10,
       "level": 1
     },
     {
@@ -1327,13 +1327,13 @@
     },
     {
       "date": "2026-11-26",
-      "count": 8,
+      "count": 16,
       "level": 1
     },
     {
       "date": "2026-12-03",
-      "count": 0,
-      "level": 0
+      "count": 21,
+      "level": 1
     },
     {
       "date": "2025-12-05",
@@ -1582,7 +1582,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 20,
+      "count": 23,
       "level": 1
     },
     {
@@ -1594,6 +1594,11 @@
       "date": "2026-11-27",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 30,
+      "level": 2
     },
     {
       "date": "2025-12-06",
