@@ -1,8 +1,8 @@
 {
   "username": "Pedrssa",
-  "generated_at": "2026-12-17T13:21:22Z",
-  "total": 2918,
-  "current_streak": 4,
+  "generated_at": "2026-12-18T12:57:08Z",
+  "total": 2949,
+  "current_streak": 5,
   "longest_streak": 13,
   "best_day": {
     "date": "2026-07-23",
@@ -1067,7 +1067,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 103,
+      "count": 105,
       "level": 4
     },
     {
@@ -1332,8 +1332,8 @@
     },
     {
       "date": "2026-12-17",
-      "count": 40,
-      "level": 2
+      "count": 61,
+      "level": 3
     },
     {
       "date": "2025-12-19",
@@ -1593,6 +1593,11 @@
     {
       "date": "2026-12-11",
       "count": 17,
+      "level": 1
+    },
+    {
+      "date": "2026-12-18",
+      "count": 8,
       "level": 1
     },
     {
