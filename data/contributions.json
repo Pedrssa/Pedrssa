@@ -1,8 +1,8 @@
 {
   "username": "Pedrssa",
-  "generated_at": "2026-12-24T14:01:06Z",
-  "total": 3028,
-  "current_streak": 0,
+  "generated_at": "2026-12-25T13:58:46Z",
+  "total": 3037,
+  "current_streak": 1,
   "longest_streak": 13,
   "best_day": {
     "date": "2026-07-23",
@@ -1593,6 +1593,11 @@
     {
       "date": "2026-12-18",
       "count": 27,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 9,
       "level": 1
     },
     {
